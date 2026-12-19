@@ -1,0 +1,191 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Ass2</title>
+  </head>
+
+  <body>
+    <form>
+      <table width="100%" style="background-color: brown">
+        <tr>
+          <td>
+            <fieldset>
+              <legend style="color: beige; background-color: brown">
+                Personal Data
+              </legend>
+
+              <fieldset style="background-color: goldenrod">
+                <legend
+                  style="background-color: cornflowerblue; padding: 35px 30px"
+                >
+                  Your Photo
+                </legend>
+                <table>
+                  <tr>
+                    <td>
+                      <label for="fName">First Name:</label>
+                    </td>
+                    <td>
+                      <input
+                        required
+                        id="fName"
+                        name="fName"
+                        type="text"
+                        placeholder="ex: Marvi"
+                      />
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <label for="lName">Second Name:</label>
+                    </td>
+                    <td>
+                      <input
+                        required
+                        id="lName"
+                        name="lName"
+                        type="text"
+                        placeholder="ex: Gamil"
+                      />
+                    </td>
+                  </tr>
+                </table>
+              </fieldset>
+
+              <br />
+              <br />
+
+              <table>
+                <tr>
+                  <td>
+                    <label for="phone">Your Phone:</label>
+                  </td>
+                  <td>
+                    <input id="phone" type="tel" name="phone" />
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <label for="email">Email:</label>
+                  </td>
+                  <td>
+                    <input id="email" type="email" name="email" />
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <label for="pass">Password:</label>
+                  </td>
+                  <td>
+                    <input id="pass" type="password" name="password" />
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <label for="rePass">Re-Password:</label>
+                  </td>
+                  <td>
+                    <input id="rePass" type="password" name="rePassword" />
+                  </td>
+                </tr>
+              </table>
+
+              <br />
+              <br />
+
+              <table>
+                <tr>
+                  <td>Choose Your Gender:</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <input type="radio" id="m" name="gender" value="male" />
+                    <label for="m">Male</label>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <input type="radio" id="f" name="gender" value="female" />
+                    <label for="f">Female</label>
+                  </td>
+                </tr>
+              </table>
+
+              <br />
+              <br />
+
+              <table>
+                <tr>
+                  <td>Choose Your Status:</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <input
+                      type="checkbox"
+                      id="s"
+                      name="status"
+                      value="student"
+                    />
+                    <label for="s">Student</label>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <input
+                      type="checkbox"
+                      id="g"
+                      name="status"
+                      value="graduated"
+                    />
+                    <label for="g">Graduated</label>
+                  </td>
+                </tr>
+              </table>
+
+              <br />
+              <br />
+
+              <table>
+                <tr>
+                  <td>Select Your University:</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <select id="uni" name="university">
+                      <option selected disabled value="">
+                        Select University
+                      </option>
+                      <option value="AUC">AUC</option>
+                      <option value="MUST">MUST</option>
+                      <option value="NUB">NUB</option>
+                    </select>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <input
+                      type="image"
+                      src="./images/Submit.png"
+                      width="100"
+                      alt="Submit"
+                    />
+                  </td>
+                </tr>
+              </table>
+            </fieldset>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

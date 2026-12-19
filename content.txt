@@ -1,0 +1,78 @@
+
+Assignment 2 - HTML Forms
+
+Project Description:
+Create a personal data form using HTML5.
+
+The form includes:
+
+1. Personal Data
+   - Fieldset
+   - Legend
+
+2. Your Photo Section
+   - Nested fieldset
+   - Legend with background color
+
+3. Personal Information
+   - First Name
+   - Second Name
+   - Phone
+   - Email
+   - Password
+   - Re-Password
+
+4. Gender Selection
+   - Male
+   - Female
+   - Radio Buttons
+
+5. Status Selection
+   - Student
+   - Graduated
+   - Checkboxes
+
+6. University Selection
+   - AUC
+   - MUST
+   - NUB
+   - Select and Option Elements
+
+7. Submit
+   - Image Input
+
+HTML Elements Used:
+- html
+- head
+- title
+- body
+- form
+- table
+- tr
+- td
+- fieldset
+- legend
+- label
+- input
+- select
+- option
+- br
+- img (if a profile image is added)
+
+Attributes Practiced:
+- id
+- name
+- type
+- value
+- placeholder
+- required
+- disabled
+- selected
+- width
+- height
+- alt
+- style
+
+Technologies:
+- HTML5
+- Inline CSS
